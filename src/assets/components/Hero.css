@@ -1,0 +1,41 @@
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 0 20px;
+}
+
+.Title {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.Title-2 {
+  font-size: 3rem;
+}
+
+.Hero-text {
+  font-size: 1.5rem;
+  margin-top: 10px;
+}
+
+
+
+.Btn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  border: none;
+  background-color: #1976d2;
+  color: white;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.hero {
+  position: relative;
+  z-index: 1000;
+}
